@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Тесты" type="PythonConfigurationType" factoryName="Python">
+    <module name="TelegramTranscriber" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="IS_MODULE_SDK" value="true" />
+    <option name="SCRIPT_NAME" value="unittest" />
+    <option name="MODULE_MODE" value="true" />
+    <option name="PARAMETERS" value="discover -s tests" />
+    <method v="2" />
+  </configuration>
+</component>
